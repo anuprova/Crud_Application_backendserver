@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "c649",
+      "name": "Anuprova Das",
+      "email": "anuprovadas@gmail.com",
+      "password": "anu123456",
+      "confirmPassword": "anu123456"
+    },
+    {
+      "id": "9495",
+      "name": "anuprovadas",
+      "email": "anuprova123@gmail.com",
+      "password": "123456",
+      "confirmPassword": "123456"
+    },
+    {
+      "id": "1ad3",
+      "name": "Anuprova ",
+      "email": "anu@1234gmail.com",
+      "password": "anu@1234",
+      "confirmPassword": "anu@1234"
+    }
+  ],
+  "product": [
+    {
+      "id": "ff85",
+      "category": "fashion",
+      "description": "kjvsljkls;nxjknvjlxdjdxn",
+      "price": 123,
+      "name": "gfjgfjkgfjkg"
+    }
+  ]
+}
